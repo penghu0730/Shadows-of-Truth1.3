@@ -22,7 +22,7 @@ AnimationClip:
     curve:
     - time: 0
       value: {fileID: 6443771468270951800, guid: 9405812f2b126b244ab96eaf8c0c6027, type: 3}
-    - time: 0.11666667
+    - time: 0.1
       value: {fileID: -623754986434314421, guid: 86bbfcf9ba7797a4e9596c5b3a16cece, type: 3}
     - time: 0.2
       value: {fileID: 4037954386845846715, guid: 626dc1efac7a85b4e9678d6c4e532e77, type: 3}

@@ -48,7 +48,7 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 0
+  spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -116,9 +116,9 @@ TextureImporter:
       name: idel6_0
       rect:
         serializedVersion: 2
-        x: 7
+        x: 52
         y: 8
-        width: 551
+        width: 503
         height: 1244
       alignment: 7
       pivot: {x: 0.5, y: 0}

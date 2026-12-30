@@ -961,8 +961,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeamManager
   playerTeamPrefabs:
-  - {fileID: 3952645062407204235, guid: 80b691c40b719394588a9434a5f71610, type: 3}
-  - {fileID: 2229560328316918149, guid: b8df1ec76cf1d3e418759162b18e1b07, type: 3}
+  - {fileID: 2805142364005590960, guid: 3e00f7985e761384682ffb6253475efe, type: 3}
   maxTeamSize: 5
 --- !u!4 &1844764911
 Transform:
@@ -1194,6 +1193,22 @@ PrefabInstance:
     - target: {fileID: 2805142364005590960, guid: 3e00f7985e761384682ffb6253475efe, type: 3}
       propertyPath: m_Name
       value: luna
+      objectReference: {fileID: 0}
+    - target: {fileID: 8676555678695137387, guid: 3e00f7985e761384682ffb6253475efe, type: 3}
+      propertyPath: m_Size.x
+      value: 5.4223433
+      objectReference: {fileID: 0}
+    - target: {fileID: 8676555678695137387, guid: 3e00f7985e761384682ffb6253475efe, type: 3}
+      propertyPath: m_Size.y
+      value: 12.78891
+      objectReference: {fileID: 0}
+    - target: {fileID: 8676555678695137387, guid: 3e00f7985e761384682ffb6253475efe, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.06504929
+      objectReference: {fileID: 0}
+    - target: {fileID: 8676555678695137387, guid: 3e00f7985e761384682ffb6253475efe, type: 3}
+      propertyPath: m_Offset.y
+      value: 6.218611
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

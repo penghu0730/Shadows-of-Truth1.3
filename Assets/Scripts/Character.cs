@@ -28,15 +28,19 @@ public class Character : MonoBehaviour
         anim = GetComponent<Animator>();
     }
 
-  
+
     public void Hurt(int amount, bool isCritical = false)
     {
+        
+        if (health > 0) anim.SetTrigger("Hit");
+
         int damageAmount = Mathf.Max(1, amount - defencePower);
         ShowDamageAmount(damageAmount, isCritical);
         health = Mathf.Max(health - damageAmount, 0);
         HandleDeath();
         UpdateEnemyHealthUI();
     }
+
 
     private void ShowDamageAmount(int damageAmount, bool isCritical)
     {
@@ -186,11 +190,17 @@ public class Character : MonoBehaviour
         }
     }
 
-    
+
     public void Hurt(int damage)
     {
+        
+        if (health > 0) anim.SetTrigger("Hit");
+
         health = Mathf.Max(0, health - damage);
-        HandleDeath(); 
+        HandleDeath();
         CharacterUIManager.instance.UpdateCharacterUI();
     }
+
+
+
 }
