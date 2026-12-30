@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: 92d7d76fe1d30fa459dd0ad5ffe45138
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2934368979162585112
+    second: shadow_of_truth_ruina_sym_light-Photoroom_0
+  - first:
+      213: 4881800515669771650
+    second: shadow_of_truth_ruina_sym_light-Photoroom_1
+  - first:
+      213: 2224318707513227591
+    second: shadow_of_truth_ruina_sym_light-Photoroom_2
+  - first:
+      213: -3320919212488130895
+    second: shadow_of_truth_ruina_sym_light-Photoroom_3
+  - first:
+      213: -8884437776975110388
+    second: shadow_of_truth_ruina_sym_light-Photoroom_4
+  - first:
+      213: -449497688535375054
+    second: shadow_of_truth_ruina_sym_light-Photoroom_5
+  - first:
+      213: -2527314579714784315
+    second: shadow_of_truth_ruina_sym_light-Photoroom_6
+  - first:
+      213: 3583114647419382806
+    second: shadow_of_truth_ruina_sym_light-Photoroom_7
+  - first:
+      213: -8747422836303563909
+    second: shadow_of_truth_ruina_sym_light-Photoroom_8
+  - first:
+      213: -3611528901427234355
+    second: shadow_of_truth_ruina_sym_light-Photoroom_9
+  - first:
+      213: -5752734747371740936
+    second: shadow_of_truth_ruina_sym_light-Photoroom_10
+  - first:
+      213: -2295471523912691610
+    second: shadow_of_truth_ruina_sym_light-Photoroom_11
+  - first:
+      213: 1133554594187133589
+    second: shadow_of_truth_ruina_sym_light-Photoroom_12
+  - first:
+      213: 1623358610804428456
+    second: shadow_of_truth_ruina_sym_light-Photoroom_13
+  - first:
+      213: 1460282490033757110
+    second: shadow_of_truth_ruina_sym_light-Photoroom_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: shadow_of_truth_ruina_sym_light-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 273
+        width: 529
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7a61dd5f60747d0800000000000000
+      internalID: -2934368979162585112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_of_truth_ruina_sym_light-Photoroom_1
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 143
+        width: 53
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 285c0d044b3afb340800000000000000
+      internalID: 4881800515669771650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_of_truth_ruina_sym_light-Photoroom_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 145
+        width: 58
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749f49c541e5ede10800000000000000
+      internalID: 2224318707513227591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_of_truth_ruina_sym_light-Photoroom_3
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 144
+        width: 53
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1beffdb3299b9e1d0800000000000000
+      internalID: -3320919212488130895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_of_truth_ruina_sym_light-Photoroom_4
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 144
+        width: 57
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f5652e9e224b480800000000000000
+      internalID: -8884437776975110388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_of_truth_ruina_sym_light-Photoroom_5
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 144
+        width: 54
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2336d7bdb3013c9f0800000000000000
+      internalID: -449497688535375054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_of_truth_ruina_sym_light-Photoroom_6
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 145
+        width: 81
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c34f60b7cc2decd0800000000000000
+      internalID: -2527314579714784315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_of_truth_ruina_sym_light-Photoroom_7
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 144
+        width: 73
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c6ee4a9c7c9b130800000000000000
+      internalID: 3583114647419382806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_of_truth_ruina_sym_light-Photoroom_8
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 145
+        width: 60
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b737cf5b649ea9680800000000000000
+      internalID: -8747422836303563909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_of_truth_ruina_sym_light-Photoroom_9
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 145
+        width: 89
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc97f5e499541edc0800000000000000
+      internalID: -3611528901427234355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_of_truth_ruina_sym_light-Photoroom_10
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 143
+        width: 134
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f06cdff93e2a20b0800000000000000
+      internalID: -5752734747371740936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_of_truth_ruina_sym_light-Photoroom_11
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 143
+        width: 50
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660d8299fc8d420e0800000000000000
+      internalID: -2295471523912691610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_of_truth_ruina_sym_light-Photoroom_12
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 145
+        width: 80
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5924908c5e13bbf00800000000000000
+      internalID: 1133554594187133589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_of_truth_ruina_sym_light-Photoroom_13
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 0
+        width: 529
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aec11c3e04578610800000000000000
+      internalID: 1623358610804428456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_of_truth_ruina_sym_light-Photoroom_14
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 65
+        width: 39
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb5f221037f34410800000000000000
+      internalID: 1460282490033757110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      shadow_of_truth_ruina_sym_light-Photoroom_0: -2934368979162585112
+      shadow_of_truth_ruina_sym_light-Photoroom_1: 4881800515669771650
+      shadow_of_truth_ruina_sym_light-Photoroom_10: -5752734747371740936
+      shadow_of_truth_ruina_sym_light-Photoroom_11: -2295471523912691610
+      shadow_of_truth_ruina_sym_light-Photoroom_12: 1133554594187133589
+      shadow_of_truth_ruina_sym_light-Photoroom_13: 1623358610804428456
+      shadow_of_truth_ruina_sym_light-Photoroom_14: 1460282490033757110
+      shadow_of_truth_ruina_sym_light-Photoroom_2: 2224318707513227591
+      shadow_of_truth_ruina_sym_light-Photoroom_3: -3320919212488130895
+      shadow_of_truth_ruina_sym_light-Photoroom_4: -8884437776975110388
+      shadow_of_truth_ruina_sym_light-Photoroom_5: -449497688535375054
+      shadow_of_truth_ruina_sym_light-Photoroom_6: -2527314579714784315
+      shadow_of_truth_ruina_sym_light-Photoroom_7: 3583114647419382806
+      shadow_of_truth_ruina_sym_light-Photoroom_8: -8747422836303563909
+      shadow_of_truth_ruina_sym_light-Photoroom_9: -3611528901427234355
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

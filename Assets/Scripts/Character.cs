@@ -58,17 +58,27 @@ public class Character : MonoBehaviour
         }
     }
 
+    private bool isAlreadyDead = false;
+
     public virtual void Die()
     {
+        if (isAlreadyDead) return;
+        isAlreadyDead = true;
+
         anim.SetBool("Dead", true);
         GetComponent<BoxCollider2D>().enabled = false;
         SetSelected(false);
 
-       
         if (BattleController.Instance != null)
         {
             BattleController.Instance.RemoveCharacter(this);
         }
+    }
+
+   
+    public void FreezeDead()
+    {
+        anim.speed = 0;
     }
 
     private void UpdateEnemyHealthUI()

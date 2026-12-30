@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a59267ec5d5321743b1f507efdafbadc, type: 3}
+  m_Name: NewConversation
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  nextSceneName: DemoScene
+  lines:
+  - speakerName: Character1
+    characterSprite: {fileID: 6046433870458603943, guid: 8f22dcbe1304c6543a1c01420ce48e27, type: 3}
+    isLeftSpeaker: 1
+    content: Wanna fight?
+  - speakerName: Character2
+    characterSprite: {fileID: -3877976131442139492, guid: 0958b167d899cfc459b64797bbbbf029, type: 3}
+    isLeftSpeaker: 0
+    content: Okay, Let's fight
+  - speakerName: Character1
+    characterSprite: {fileID: 6046433870458603943, guid: 8f22dcbe1304c6543a1c01420ce48e27, type: 3}
+    isLeftSpeaker: 1
+    content: Alright, fight
+  - speakerName: Character2
+    characterSprite: {fileID: -3877976131442139492, guid: 0958b167d899cfc459b64797bbbbf029, type: 3}
+    isLeftSpeaker: 0
+    content: Fight
